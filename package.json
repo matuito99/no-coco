@@ -1,0 +1,11 @@
+{
+  "name": "estetica-automotiva-3d",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site premium de estética automotiva com configurador 3D, agendamento e painel administrativo.",
+  "scripts": {
+    "dev": "npx --yes serve public -l 3000",
+    "start": "npx --yes serve public -l 3000"
+  },
+  "engines": { "node": ">=18" }
+}
